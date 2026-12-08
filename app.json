@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "FirebaseAuthApp",
+    "slug": "firebase-auth-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "firebaseauthapp",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.example.firebaseauthapp",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.firebaseauthapp",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
